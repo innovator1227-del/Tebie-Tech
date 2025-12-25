@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="calculator" id="calculator">
+
+        <button class="btn cal"
+        onclick="location.href='../normal/index.html'">👈NORMAL</button>
+
+        <div class="calculator-screen">
+            <input type="text" id="screen" disabled>
+        </div>
+
+        <!-- Function row -->
+        <div class="row function-row">
+            <button class="btn purple" onclick="press">3√</button>
+            <button class="btn purple">cotbx</button>
+            <button class="btn purple">acot</button>
+            <button class="btn purple">ON</button>
+        </div>
+
+        <!-- Number & operators -->
+        <div class="row">
+            <button class="btn">x²</button>
+            <button class="btn">x³</button>
+            <button class="btn">x⁴</button>
+            <button class="btn">x⁵</button>
+            <button class="btn">x⁶</button>
+            <button class="btn">x⁷</button>
+            <button class="btn">x⁸</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">x⁹</button>
+            <button class="btn">log</button>
+            <button class="btn">ln</button>
+            <button class="btn">e</button>
+            <button class="btn">cot</button>
+            <button class="btn">coth</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">asin</button>
+            <button class="btn">asinh</button>
+            <button class="btn">sinh</button>
+            <button class="btn">sin</button>
+            <button class="btn">cos</button>
+            <button class="btn">cosh</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">acos</button>
+            <button class="btn">acosh</button>
+            <button class="btn">tan</button>
+            <button class="btn">tanh</button>
+            <button class="btn">atan</button>
+            <button class="btn">atanh</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">7</button>
+            <button class="btn">8</button>
+            <button class="btn">9</button>
+            <button class="btn">DEL</button>
+            <button class="btn ac">AC</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">4</button>
+            <button class="btn">5</button>
+            <button class="btn">6</button>
+            <button class="btn">×</button>
+            <button class="btn">÷</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">1</button>
+            <button class="btn">2</button>
+            <button class="btn">3</button>
+            <button class="btn">+</button>
+            <button class="btn">−</button>
+        </div>
+
+        <div class="row">
+            <button class="btn">0</button>
+            <button class="btn">.</button>
+            <button class="btn">EXP</button>
+            <button class="btn">ANS</button>
+            <button class="btn operator">=</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
